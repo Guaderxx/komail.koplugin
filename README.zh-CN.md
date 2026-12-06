@@ -7,8 +7,9 @@ KOMail 是一个 **KOReader 插件**，用于在电纸书上通过 IMAP 阅读�
 它不是 Kindle 原生应用。当前测试设备是 Kindle PaperWhite，运行目标是
 KOReader。
 
-- **项目状态**：维护中，pre-1.0，已在真实设备测试
-- **版本**：0.3.0
+- **项目状态**：1.0.0 首个公开版本，已在真实设备测试
+- **版本**：1.0.0
+- **更新记录**：[CHANGELOG.md](CHANGELOG.md)
 - **英文文档**：[README.md](README.md)
 - **项目记录**：[PROJECT_zh.md](PROJECT_zh.md) · [English](PROJECT.md)
 
@@ -96,11 +97,14 @@ plugins/komail.koplugin/
 
 ## 安装
 
-把插件目录放到：
+从[最新 Release](https://github.com/Guaderxx/komail.koplugin/releases/latest)
+下载 `komail.koplugin-v1.0.0.zip`，解压到 KOReader 的 `plugins/` 下，最终目录为：
 
 ```text
 koreader/plugins/komail.koplugin/
 ```
+
+也可以直接复制源码中的插件目录。
 
 重启 KOReader，在：
 

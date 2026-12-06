@@ -2,7 +2,7 @@
 
 ## Status
 
-KOMail is a maintained, pre-1.0 KOReader plugin. It has been exercised on a real
+KOMail **1.0.0** is the first public release. It has been exercised on a real
 Kindle PaperWhite 6 with QQ Mail: inbox reading, mark-read/hide, archive, trash,
 multi-account switching, sleep/resume, lock screen and History filtering.
 

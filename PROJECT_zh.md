@@ -2,9 +2,9 @@
 
 ## 项目状况
 
-KOMail 是一个维护中的 pre-1.0 KOReader 插件。已在真实 Kindle PaperWhite 6 +
-QQ 邮箱上验证收件箱阅读、标记已读并隐藏、归档、回收站、多账号切换、休眠恢复、
-锁屏和 History 过滤。
+KOMail **1.0.0** 是首个公开版本。已在真实 Kindle PaperWhite 6 + QQ 邮箱上验证
+收件箱阅读、标记已读并隐藏、归档、回收站、多账号切换、休眠恢复、锁屏和
+History 过滤。
 
 ## 项目目的
 
