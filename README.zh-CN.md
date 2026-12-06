@@ -7,8 +7,9 @@ KOMail 是一个 **KOReader 插件**，用于在电纸书上通过 IMAP 阅读�
 它不是 Kindle 原生应用。当前测试设备是 Kindle PaperWhite，运行目标是
 KOReader。
 
-- **项目状态**：1.0.0 首个公开版本，已在真实设备测试
-- **版本**：1.0.0
+- **项目状态**：1.0.1，已在真实设备测试
+- **版本**：1.0.1
+- **许可证**：[GNU GPL v3.0 only](LICENSE)
 - **更新记录**：[CHANGELOG.md](CHANGELOG.md)
 - **英文文档**：[README.md](README.md)
 - **项目记录**：[PROJECT_zh.md](PROJECT_zh.md) · [English](PROJECT.md)
@@ -98,7 +99,7 @@ plugins/komail.koplugin/
 ## 安装
 
 从[最新 Release](https://github.com/Guaderxx/komail.koplugin/releases/latest)
-下载 `komail.koplugin-v1.0.0.zip`，解压到 KOReader 的 `plugins/` 下，最终目录为：
+下载 `komail.koplugin-v1.0.1.zip`，解压到 KOReader 的 `plugins/` 下，最终目录为：
 
 ```text
 koreader/plugins/komail.koplugin/
@@ -190,3 +191,12 @@ cd /mnt/us/koreader
 
 主要实现由 DeepSeek Harness 的 `deepseek-flash` agent 完成；项目所有者提供需求、
 测试设备和验收。耗时、token 和费用见 [PROJECT_zh.md](PROJECT_zh.md)。
+
+## 许可证
+
+KOMail 是自由软件，使用 **GNU General Public License v3.0 only**
+（`GPL-3.0-only`）许可证。
+
+Copyright (C) 2026 Guaderxx。
+
+完整文本见 [LICENSE](LICENSE)。

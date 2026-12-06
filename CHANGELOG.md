@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0.1 — 2026-12-06
+
+License and metadata release.
+
+- Added the GNU General Public License v3.0 only (`GPL-3.0-only`).
+- Added the `LICENSE` file and copyright notice.
+- Updated version metadata and documentation.
+- No functional code changes.
+
 ## v1.0.0 — 2026-12-06
 
 First public release.

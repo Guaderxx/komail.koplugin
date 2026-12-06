@@ -2,7 +2,8 @@
 
 ## Status
 
-KOMail **1.0.0** is the first public release. It has been exercised on a real
+KOMail **1.0.1** is the current public release, distributed under the
+**GNU General Public License v3.0 only**. It has been exercised on a real
 Kindle PaperWhite 6 with QQ Mail: inbox reading, mark-read/hide, archive, trash,
 multi-account switching, sleep/resume, lock screen and History filtering.
 
@@ -112,6 +113,11 @@ komail.koplugin/
 - Generated mail documents are filtered from KOReader History.
 - KOReader/SimpleUI internal APIs may require a compatibility fix after a major
   update.
+
+## License
+
+GNU General Public License v3.0 only (`GPL-3.0-only`).
+Copyright (C) 2026 Guaderxx. See [LICENSE](LICENSE).
 
 ## Documentation
 

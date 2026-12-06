@@ -2,9 +2,9 @@
 
 ## 项目状况
 
-KOMail **1.0.0** 是首个公开版本。已在真实 Kindle PaperWhite 6 + QQ 邮箱上验证
-收件箱阅读、标记已读并隐藏、归档、回收站、多账号切换、休眠恢复、锁屏和
-History 过滤。
+KOMail **1.0.1** 是当前公开版本，使用 **GNU GPL v3.0 only** 许可证。已在真实
+Kindle PaperWhite 6 + QQ 邮箱上验证收件箱阅读、标记已读并隐藏、归档、回收站、
+多账号切换、休眠恢复、锁屏和 History 过滤。
 
 ## 项目目的
 
@@ -107,6 +107,11 @@ komail.koplugin/
 - 账号授权码明文保存在插件内；
 - 生成的邮件文档会从 KOReader History 中过滤；
 - KOReader/SimpleUI 内部 API 在大版本升级后可能需要兼容修复。
+
+## 许可证
+
+GNU General Public License v3.0 only（`GPL-3.0-only`）。
+Copyright (C) 2026 Guaderxx。完整文本见 [LICENSE](LICENSE)。
 
 ## 文档
 

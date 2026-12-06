@@ -7,8 +7,9 @@ authorization code), but works with standard IMAP servers.
 It is not a Kindle application. The current test device is a Kindle PaperWhite,
 but the runtime target is KOReader.
 
-- **Status**: 1.0.0 first public release; tested on a real device
-- **Version**: 1.0.0
+- **Status**: 1.0.1; tested on a real device
+- **Version**: 1.0.1
+- **License**: [GNU GPL v3.0 only](LICENSE)
 - **Release notes**: [CHANGELOG.md](CHANGELOG.md)
 - **Chinese documentation**: [README.zh-CN.md](README.zh-CN.md)
 - **Project record**: [PROJECT.md](PROJECT.md) · [中文](PROJECT_zh.md)
@@ -99,7 +100,7 @@ documents. Nothing account-specific is shared between accounts.
 
 ## Install
 
-Download `komail.koplugin-v1.0.0.zip` from the
+Download `komail.koplugin-v1.0.1.zip` from the
 [latest release](https://github.com/Guaderxx/komail.koplugin/releases/latest)
 and extract it under KOReader's `plugins/` directory, so the final path is:
 
@@ -197,3 +198,12 @@ cd /mnt/us/koreader
 Implemented primarily by the DeepSeek Harness `deepseek-flash` agent; the
 project owner supplied requirements, the test device and acceptance testing.
 Time, token usage and cost are recorded in [PROJECT.md](PROJECT.md).
+
+## License
+
+KOMail is free software licensed under the **GNU General Public License v3.0
+only** (`GPL-3.0-only`).
+
+Copyright (C) 2026 Guaderxx.
+
+See [LICENSE](LICENSE) for the full text.
