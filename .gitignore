@@ -1,0 +1,7 @@
+# local test artifacts
+*.tmp
+*.log
+
+# raw device captures may contain mail content; commit only redacted copies
+screenshots/raw/
+screenshots/*.orig
